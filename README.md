@@ -71,20 +71,20 @@ flask --app index.py run
 
 ## 🔐 Endpoints de autenticación
 
-| Método | Ruta | Descripción |
-|--------|------|-------------|
-| POST | `/api/auth/register` | Registrar usuario |
-| POST | `/api/auth/login` | Iniciar sesión |
+| Método |     Ruta           |    Descripción    |
+|--------|--------------------|-------------------|
+| POST   |`/api/auth/register`| Registrar usuario |
+| POST   | `/api/auth/login`  | Iniciar sesión    |
 
 ## ✅ Endpoints de tareas (requieren token JWT)
 
-| Método | Ruta | Descripción |
-|--------|------|-------------|
-| GET | `/api/tasks/` | Listar todas las tareas |
-| POST | `/api/tasks/` | Crear nueva tarea |
-| GET | `/api/tasks/{id}` | Ver detalle de una tarea |
-| PUT | `/api/tasks/{id}` | Actualizar tarea |
-| DELETE | `/api/tasks/{id}` | Eliminar tarea |
+| Método | Ruta              | Descripción              |
+|--------|-------------------|--------------------------|
+| GET    | `/api/tasks/`     | Listar todas las tareas  |
+| POST   | `/api/tasks/`     | Crear nueva tarea        |
+| GET    | `/api/tasks/{id}` | Ver detalle de una tarea |
+| PUT    | `/api/tasks/{id}` | Actualizar tarea         |
+| DELETE | `/api/tasks/{id}` | Eliminar tarea           |
 
 ## 🔑 Uso del token JWT
 
